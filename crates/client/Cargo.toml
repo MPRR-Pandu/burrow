@@ -1,0 +1,19 @@
+[package]
+name = "burrow-client"
+edition.workspace = true
+rust-version.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "burrow-client"
+path = "src/main.rs"
+
+[dependencies]
+burrow-core.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
